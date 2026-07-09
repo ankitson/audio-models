@@ -1,0 +1,32 @@
+{
+  "test_name": "tts-prompt-1",
+  "tts_model": "audiocpp/pocket-tts",
+  "stt_model": "audiocpp/qwen3-asr",
+  "input_text": "Hello, how are you doing today?",
+  "expected_transcript": "Hello, how are you doing today?",
+  "timestamp": "2026-07-09T02:23:04.039268+00:00",
+  "tts": {
+    "status": 200,
+    "latency": 0.735,
+    "vram_before": 6321,
+    "vram_after": 7033,
+    "cold": true,
+    "_audio_size": 80684,
+    "_audio_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/audiocpp_audiocpp/pocket_tts_qwen3_asr/tts/tts-prompt-1_a54f84ae.wav",
+    "_result_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/audiocpp_audiocpp/pocket_tts_qwen3_asr/tts/tts-prompt-1_a54f84ae.json"
+  },
+  "stt": {
+    "status": 200,
+    "latency": 0.2957,
+    "transcript": "Hello. How are you doing today?",
+    "vram_before": 7033,
+    "vram_after": 6921,
+    "cold": true,
+    "_audio_size": 0,
+    "_result_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/audiocpp_audiocpp/pocket_tts_qwen3_asr/stt/tts-prompt-1_a54f84ae.json"
+  },
+  "wer": 16.7,
+  "cer": 3.2,
+  "exact_match": false,
+  "_audio_size": 0
+}

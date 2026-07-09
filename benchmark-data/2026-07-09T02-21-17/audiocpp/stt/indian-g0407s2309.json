@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "latency": 0.2432,
+  "transcript": "Replay the song \"Still and Bound.\"",
+  "vram_before": 4845,
+  "vram_after": 5003,
+  "cold": true,
+  "wer": 50.0,
+  "cer": 14.7,
+  "exact_match": false,
+  "test_name": "indian-g0407s2309",
+  "stt_model": "audiocpp/qwen3-asr",
+  "_audio_size": 0
+}

@@ -1,0 +1,1 @@
+{"is_bifrost_error":false,"status_code":500,"error":{"type":"server_error","message":"failed to allocate Qwen3 talker prefill graph"},"extra_fields":{"routing_info":{"provider":"audiocpp","model":"qwen3-tts","key":"audiocpp-noauth"},"provider":"audiocpp","original_model_requested":"qwen3-tts","resolved_model_used":"qwen3-tts","request_type":"speech"}}

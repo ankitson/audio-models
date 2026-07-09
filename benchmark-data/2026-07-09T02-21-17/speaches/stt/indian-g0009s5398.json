@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "latency": 0.5824,
+  "transcript": "055 1782 501",
+  "vram_before": 4431,
+  "vram_after": 4431,
+  "cold": true,
+  "wer": 100.0,
+  "cer": 95.8,
+  "exact_match": false,
+  "test_name": "indian-g0009s5398",
+  "stt_model": "speaches/deepdml/faster-whisper-large-v3-turbo-ct2",
+  "_audio_size": 0
+}

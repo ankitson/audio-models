@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-07-09T02-21-17",
+  "providers_tested": [
+    "speaches",
+    "audiocpp",
+    "nemotron-asr"
+  ],
+  "total_tests": 48,
+  "output_dir": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17",
+  "summary_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/_summary.md",
+  "metrics": [
+    {
+      "name": "status",
+      "unit": "",
+      "description": "HTTP status code (200=ok, 500=error, etc.)"
+    },
+    {
+      "name": "latency_total",
+      "unit": "s",
+      "description": "Wall-clock time for the full request (cold or warm)"
+    },
+    {
+      "name": "latency_model",
+      "unit": "s",
+      "description": "Time reported by the model/proxy (excludes networking)"
+    },
+    {
+      "name": "vram_before",
+      "unit": "MiB",
+      "description": "GPU memory used before the request"
+    },
+    {
+      "name": "vram_after",
+      "unit": "MiB",
+      "description": "GPU memory used after the request"
+    },
+    {
+      "name": "vram_delta",
+      "unit": "MiB",
+      "description": "vram_after - vram_before"
+    },
+    {
+      "name": "audio_size",
+      "unit": "bytes",
+      "description": "Size of generated TTS audio (0 for STT)"
+    },
+    {
+      "name": "stt_wer",
+      "unit": "%",
+      "description": "Word Error Rate vs ground truth (0=perfect)"
+    },
+    {
+      "name": "stt_exact_match",
+      "unit": "bool",
+      "description": "Whether STT output matches ground truth exactly"
+    },
+    {
+      "name": "stt_cer",
+      "unit": "%",
+      "description": "Character Error Rate"
+    },
+    {
+      "name": "audio_format",
+      "unit": "",
+      "description": "RIFF WAV, MPEG ADTS, etc."
+    },
+    {
+      "name": "audio_sample_rate",
+      "unit": "Hz",
+      "description": "Audio sample rate"
+    },
+    {
+      "name": "cold",
+      "unit": "bool",
+      "description": "True if this was a cold-start (model loaded on this request)"
+    }
+  ]
+}

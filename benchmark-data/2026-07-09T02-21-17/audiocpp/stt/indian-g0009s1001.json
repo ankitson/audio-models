@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "latency": 0.3765,
+  "transcript": "After I finish up here, we can talk about your training in Paris.",
+  "vram_before": 4982,
+  "vram_after": 5176,
+  "cold": true,
+  "wer": 0.0,
+  "cer": 0.0,
+  "exact_match": true,
+  "test_name": "indian-g0009s1001",
+  "stt_model": "audiocpp/qwen3-asr",
+  "_audio_size": 0
+}

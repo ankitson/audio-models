@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "latency": 0.6086,
+  "transcript": "After I finish up here, we can talk about your training in Paris.",
+  "vram_before": 4431,
+  "vram_after": 4431,
+  "cold": true,
+  "wer": 0.0,
+  "cer": 0.0,
+  "exact_match": true,
+  "test_name": "indian-g0009s1001",
+  "stt_model": "speaches/deepdml/faster-whisper-large-v3-turbo-ct2",
+  "_audio_size": 0
+}

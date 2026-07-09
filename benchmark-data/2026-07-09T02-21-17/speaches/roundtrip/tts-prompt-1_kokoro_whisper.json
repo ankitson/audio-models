@@ -1,0 +1,32 @@
+{
+  "test_name": "tts-prompt-1",
+  "tts_model": "speaches/speaches-ai/Kokoro-82M-v1.0-ONNX",
+  "stt_model": "speaches/deepdml/faster-whisper-large-v3-turbo-ct2",
+  "input_text": "Hello, how are you doing today?",
+  "expected_transcript": "Hello, how are you doing today?",
+  "timestamp": "2026-07-09T02:21:52.310588+00:00",
+  "tts": {
+    "status": 200,
+    "latency": 2.5677,
+    "vram_before": 4431,
+    "vram_after": 4451,
+    "cold": true,
+    "_audio_size": 15336,
+    "_audio_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/speaches_speaches/kokoro_whisper/tts/tts-prompt-1_89832a3f.wav",
+    "_result_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/speaches_speaches/kokoro_whisper/tts/tts-prompt-1_89832a3f.json"
+  },
+  "stt": {
+    "status": 200,
+    "latency": 0.6222,
+    "transcript": "Hello, how are you doing today?",
+    "vram_before": 4451,
+    "vram_after": 4451,
+    "cold": true,
+    "_audio_size": 0,
+    "_result_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/speaches_speaches/kokoro_whisper/stt/tts-prompt-1_89832a3f.json"
+  },
+  "wer": 0.0,
+  "cer": 0.0,
+  "exact_match": true,
+  "_audio_size": 0
+}

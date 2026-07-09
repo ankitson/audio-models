@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "latency": 0.3703,
+  "transcript": "re pe at  the  s ong  ple ase",
+  "vram_before": 2201,
+  "vram_after": 2201,
+  "cold": true,
+  "wer": 100.0,
+  "cer": 31.8,
+  "exact_match": false,
+  "test_name": "indian-g00849s4374",
+  "stt_model": "nemotron-asr/parakeet-ctc-0.6b",
+  "_audio_size": 0
+}

@@ -1,0 +1,32 @@
+{
+  "test_name": "tts-prompt-4",
+  "tts_model": "speaches/speaches-ai/Kokoro-82M-v1.0-ONNX",
+  "stt_model": "speaches/deepdml/faster-whisper-large-v3-turbo-ct2",
+  "input_text": "Excellent question. Here is my detailed answer.",
+  "expected_transcript": "Excellent question. Here is my detailed answer.",
+  "timestamp": "2026-07-09T02:21:59.303938+00:00",
+  "tts": {
+    "status": 200,
+    "latency": 1.4701,
+    "vram_before": 4451,
+    "vram_after": 4451,
+    "cold": true,
+    "_audio_size": 23808,
+    "_audio_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/speaches_speaches/kokoro_whisper/tts/tts-prompt-4_d6c22633.wav",
+    "_result_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/speaches_speaches/kokoro_whisper/tts/tts-prompt-4_d6c22633.json"
+  },
+  "stt": {
+    "status": 200,
+    "latency": 0.5629,
+    "transcript": "Excellent question, here is my detailed answer.",
+    "vram_before": 4451,
+    "vram_after": 4451,
+    "cold": true,
+    "_audio_size": 0,
+    "_result_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/speaches_speaches/kokoro_whisper/stt/tts-prompt-4_d6c22633.json"
+  },
+  "wer": 14.3,
+  "cer": 2.1,
+  "exact_match": false,
+  "_audio_size": 0
+}

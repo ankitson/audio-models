@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "latency": 0.6222,
+  "transcript": "Hello, how are you doing today?",
+  "vram_before": 4451,
+  "vram_after": 4451,
+  "cold": true,
+  "_audio_size": 0
+}

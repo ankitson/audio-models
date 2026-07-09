@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "latency": 4.6327,
+  "transcript": "Concord returned to its place amidst the tents.",
+  "vram_before": 2201,
+  "vram_after": 4431,
+  "cold": true,
+  "test_name": "librispeech-clean",
+  "stt_model": "speaches/deepdml/faster-whisper-large-v3-turbo-ct2",
+  "_audio_size": 0
+}

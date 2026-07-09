@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "latency": 0.5781,
+  "transcript": "Repeat the song please.",
+  "vram_before": 4431,
+  "vram_after": 4417,
+  "cold": true,
+  "wer": 25.0,
+  "cer": 4.5,
+  "exact_match": false,
+  "test_name": "indian-g00849s4374",
+  "stt_model": "speaches/deepdml/faster-whisper-large-v3-turbo-ct2",
+  "_audio_size": 0
+}

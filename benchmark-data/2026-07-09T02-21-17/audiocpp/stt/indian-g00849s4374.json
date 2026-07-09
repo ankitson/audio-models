@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "latency": 0.2262,
+  "transcript": "Repeat the song, please.",
+  "vram_before": 5093,
+  "vram_after": 4845,
+  "cold": true,
+  "wer": 50.0,
+  "cer": 9.1,
+  "exact_match": false,
+  "test_name": "indian-g00849s4374",
+  "stt_model": "audiocpp/qwen3-asr",
+  "_audio_size": 0
+}

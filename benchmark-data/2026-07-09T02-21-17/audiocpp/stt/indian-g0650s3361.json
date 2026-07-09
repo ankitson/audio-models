@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "latency": 0.2437,
+  "transcript": "Play that song again and again.",
+  "vram_before": 5003,
+  "vram_after": 4863,
+  "cold": true,
+  "wer": 16.7,
+  "cer": 3.3,
+  "exact_match": false,
+  "test_name": "indian-g0650s3361",
+  "stt_model": "audiocpp/qwen3-asr",
+  "_audio_size": 0
+}

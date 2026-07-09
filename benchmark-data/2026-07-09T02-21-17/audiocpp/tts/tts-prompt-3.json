@@ -1,0 +1,10 @@
+{
+  "status": 200,
+  "latency": 0.6882,
+  "vram_before": 7297,
+  "vram_after": 3181,
+  "cold": true,
+  "test_name": "tts-prompt-3",
+  "tts_model": "audiocpp/pocket-tts",
+  "_audio_size": 111404
+}

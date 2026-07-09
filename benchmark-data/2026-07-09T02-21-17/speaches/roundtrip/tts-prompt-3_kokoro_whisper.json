@@ -1,0 +1,32 @@
+{
+  "test_name": "tts-prompt-3",
+  "tts_model": "speaches/speaches-ai/Kokoro-82M-v1.0-ONNX",
+  "stt_model": "speaches/deepdml/faster-whisper-large-v3-turbo-ct2",
+  "input_text": "I see. Let me think about that for a moment.",
+  "expected_transcript": "I see. Let me think about that for a moment.",
+  "timestamp": "2026-07-09T02:21:57.591446+00:00",
+  "tts": {
+    "status": 200,
+    "latency": 1.0055,
+    "vram_before": 4451,
+    "vram_after": 4451,
+    "cold": true,
+    "_audio_size": 19272,
+    "_audio_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/speaches_speaches/kokoro_whisper/tts/tts-prompt-3_3446e743.wav",
+    "_result_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/speaches_speaches/kokoro_whisper/tts/tts-prompt-3_3446e743.json"
+  },
+  "stt": {
+    "status": 200,
+    "latency": 0.5611,
+    "transcript": "I see. Let me think about that for a moment.",
+    "vram_before": 4451,
+    "vram_after": 4451,
+    "cold": true,
+    "_audio_size": 0,
+    "_result_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/speaches_speaches/kokoro_whisper/stt/tts-prompt-3_3446e743.json"
+  },
+  "wer": 0.0,
+  "cer": 0.0,
+  "exact_match": true,
+  "_audio_size": 0
+}

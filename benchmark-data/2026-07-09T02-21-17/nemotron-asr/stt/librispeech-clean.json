@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "latency": 0.8955,
+  "transcript": "conc ord  ret urn ed  to  its  place  am id st  the  t ents",
+  "vram_before": 2201,
+  "vram_after": 2201,
+  "cold": true,
+  "test_name": "librispeech-clean",
+  "stt_model": "nemotron-asr/parakeet-ctc-0.6b",
+  "_audio_size": 0
+}

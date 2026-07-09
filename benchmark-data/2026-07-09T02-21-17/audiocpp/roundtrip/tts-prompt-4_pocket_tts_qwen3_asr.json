@@ -1,0 +1,32 @@
+{
+  "test_name": "tts-prompt-4",
+  "tts_model": "audiocpp/pocket-tts",
+  "stt_model": "audiocpp/qwen3-asr",
+  "input_text": "Excellent question. Here is my detailed answer.",
+  "expected_transcript": "Excellent question. Here is my detailed answer.",
+  "timestamp": "2026-07-09T02:24:06.088736+00:00",
+  "tts": {
+    "status": 200,
+    "latency": 0.1005,
+    "vram_before": 7169,
+    "vram_after": 7133,
+    "cold": true,
+    "_audio_size": 107564,
+    "_audio_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/audiocpp_audiocpp/pocket_tts_qwen3_asr/tts/tts-prompt-4_078f8c40.wav",
+    "_result_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/audiocpp_audiocpp/pocket_tts_qwen3_asr/tts/tts-prompt-4_078f8c40.json"
+  },
+  "stt": {
+    "status": 200,
+    "latency": 0.2748,
+    "transcript": "Excellent question. Here is my detailed answer.",
+    "vram_before": 7133,
+    "vram_after": 7117,
+    "cold": true,
+    "_audio_size": 0,
+    "_result_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/audiocpp_audiocpp/pocket_tts_qwen3_asr/stt/tts-prompt-4_078f8c40.json"
+  },
+  "wer": 0.0,
+  "cer": 0.0,
+  "exact_match": true,
+  "_audio_size": 0
+}

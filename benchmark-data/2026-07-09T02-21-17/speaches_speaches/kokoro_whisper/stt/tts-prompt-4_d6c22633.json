@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "latency": 0.5629,
+  "transcript": "Excellent question, here is my detailed answer.",
+  "vram_before": 4451,
+  "vram_after": 4451,
+  "cold": true,
+  "_audio_size": 0
+}

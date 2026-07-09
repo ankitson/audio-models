@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "latency": 0.2734,
+  "transcript": "zero five five one seven eight two five zero one",
+  "vram_before": 5175,
+  "vram_after": 5093,
+  "cold": true,
+  "wer": 0.0,
+  "cer": 0.0,
+  "exact_match": true,
+  "test_name": "indian-g0009s5398",
+  "stt_model": "audiocpp/qwen3-asr",
+  "_audio_size": 0
+}

@@ -1,0 +1,9 @@
+{
+  "status": 500,
+  "latency": 0.0144,
+  "vram_before": 4863,
+  "vram_after": 6321,
+  "cold": true,
+  "error": "{\"is_bifrost_error\":false,\"status_code\":500,\"error\":{\"type\":\"server_error\",\"message\":\"failed to allocate Qwen3 talker prefill graph\"},\"extra_fields\":{\"routing_info\":{\"provider\":\"audiocpp\",\"model\":\"qwe",
+  "_audio_size": 353
+}

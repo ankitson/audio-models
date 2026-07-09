@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "latency": 0.4094,
+  "transcript": "play  that  s ong  again  and  again",
+  "vram_before": 2201,
+  "vram_after": 2187,
+  "cold": true,
+  "wer": 33.3,
+  "cer": 20.0,
+  "exact_match": false,
+  "test_name": "indian-g0650s3361",
+  "stt_model": "nemotron-asr/parakeet-ctc-0.6b",
+  "_audio_size": 0
+}

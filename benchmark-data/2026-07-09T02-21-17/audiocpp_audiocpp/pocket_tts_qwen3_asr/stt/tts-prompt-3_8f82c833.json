@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "latency": 1.0649,
+  "transcript": "I see. Let me think about that for a moment.",
+  "vram_before": 3203,
+  "vram_after": 5713,
+  "cold": true,
+  "_audio_size": 0
+}

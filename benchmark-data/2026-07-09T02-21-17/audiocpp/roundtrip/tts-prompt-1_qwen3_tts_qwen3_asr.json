@@ -1,0 +1,27 @@
+{
+  "test_name": "tts-prompt-1",
+  "tts_model": "audiocpp/qwen3-tts",
+  "stt_model": "audiocpp/qwen3-asr",
+  "input_text": "Hello, how are you doing today?",
+  "expected_transcript": "Hello, how are you doing today?",
+  "timestamp": "2026-07-09T02:22:37.789133+00:00",
+  "tts": {
+    "status": 500,
+    "latency": 0.0144,
+    "vram_before": 4863,
+    "vram_after": 6321,
+    "cold": true,
+    "error": "{\"is_bifrost_error\":false,\"status_code\":500,\"error\":{\"type\":\"server_error\",\"message\":\"failed to allocate Qwen3 talker prefill graph\"},\"extra_fields\":{\"routing_info\":{\"provider\":\"audiocpp\",\"model\":\"qwe",
+    "_audio_size": 353,
+    "_audio_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/audiocpp_audiocpp/qwen3_tts_qwen3_asr/tts/tts-prompt-1_71dd7950.wav",
+    "_result_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/audiocpp_audiocpp/qwen3_tts_qwen3_asr/tts/tts-prompt-1_71dd7950.json"
+  },
+  "stt": {
+    "status": -1,
+    "transcript": "NO_TTS_AUDIO"
+  },
+  "wer": 100.0,
+  "cer": 100.0,
+  "exact_match": false,
+  "_audio_size": 0
+}

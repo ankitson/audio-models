@@ -1,0 +1,32 @@
+{
+  "test_name": "tts-prompt-2",
+  "tts_model": "audiocpp/pocket-tts",
+  "stt_model": "audiocpp/qwen3-asr",
+  "input_text": "That is great to hear. What can I help you with?",
+  "expected_transcript": "That is great to hear. What can I help you with?",
+  "timestamp": "2026-07-09T02:23:20.539133+00:00",
+  "tts": {
+    "status": 200,
+    "latency": 0.1246,
+    "vram_before": 6927,
+    "vram_after": 7161,
+    "cold": true,
+    "_audio_size": 134444,
+    "_audio_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/audiocpp_audiocpp/pocket_tts_qwen3_asr/tts/tts-prompt-2_eca4aef0.wav",
+    "_result_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/audiocpp_audiocpp/pocket_tts_qwen3_asr/tts/tts-prompt-2_eca4aef0.json"
+  },
+  "stt": {
+    "status": 200,
+    "latency": 0.2902,
+    "transcript": "That is great to hear. What can I help you with?",
+    "vram_before": 7161,
+    "vram_after": 7313,
+    "cold": true,
+    "_audio_size": 0,
+    "_result_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/audiocpp_audiocpp/pocket_tts_qwen3_asr/stt/tts-prompt-2_eca4aef0.json"
+  },
+  "wer": 0.0,
+  "cer": 0.0,
+  "exact_match": true,
+  "_audio_size": 0
+}

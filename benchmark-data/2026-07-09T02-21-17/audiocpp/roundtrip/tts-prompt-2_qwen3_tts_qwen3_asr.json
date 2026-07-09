@@ -1,0 +1,27 @@
+{
+  "test_name": "tts-prompt-2",
+  "tts_model": "audiocpp/qwen3-tts",
+  "stt_model": "audiocpp/qwen3-asr",
+  "input_text": "That is great to hear. What can I help you with?",
+  "expected_transcript": "That is great to hear. What can I help you with?",
+  "timestamp": "2026-07-09T02:23:05.254375+00:00",
+  "tts": {
+    "status": 500,
+    "latency": 0.0147,
+    "vram_before": 6921,
+    "vram_after": 6927,
+    "cold": true,
+    "error": "{\"is_bifrost_error\":false,\"status_code\":500,\"error\":{\"type\":\"server_error\",\"message\":\"failed to allocate Qwen3 talker prefill graph\"},\"extra_fields\":{\"routing_info\":{\"provider\":\"audiocpp\",\"model\":\"qwe",
+    "_audio_size": 353,
+    "_audio_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/audiocpp_audiocpp/qwen3_tts_qwen3_asr/tts/tts-prompt-2_5197fb6c.wav",
+    "_result_file": "/home/ankit/hroot/devserver/data/2026-07-09T02-21-17/audiocpp_audiocpp/qwen3_tts_qwen3_asr/tts/tts-prompt-2_5197fb6c.json"
+  },
+  "stt": {
+    "status": -1,
+    "transcript": "NO_TTS_AUDIO"
+  },
+  "wer": 100.0,
+  "cer": 100.0,
+  "exact_match": false,
+  "_audio_size": 0
+}

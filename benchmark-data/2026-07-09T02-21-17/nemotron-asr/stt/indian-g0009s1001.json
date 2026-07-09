@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "latency": 0.7539,
+  "transcript": "after  i  fin ish  up  here  we  can  talk  about  your  tra in ing  in  par is",
+  "vram_before": 2201,
+  "vram_after": 2201,
+  "cold": true,
+  "wer": 61.5,
+  "cer": 26.2,
+  "exact_match": false,
+  "test_name": "indian-g0009s1001",
+  "stt_model": "nemotron-asr/parakeet-ctc-0.6b",
+  "_audio_size": 0
+}

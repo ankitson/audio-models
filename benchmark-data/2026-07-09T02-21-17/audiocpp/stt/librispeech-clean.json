@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "latency": 3.763,
+  "transcript": "Concord returned to its place amidst the tents.",
+  "vram_before": 2204,
+  "vram_after": 4982,
+  "cold": true,
+  "test_name": "librispeech-clean",
+  "stt_model": "audiocpp/qwen3-asr",
+  "_audio_size": 0
+}

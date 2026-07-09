@@ -1,0 +1,10 @@
+{
+  "status": 200,
+  "latency": 1.0674,
+  "vram_before": 4451,
+  "vram_after": 4451,
+  "cold": true,
+  "test_name": "tts-prompt-3",
+  "tts_model": "speaches/speaches-ai/Kokoro-82M-v1.0-ONNX",
+  "_audio_size": 19272
+}
